@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lblroofing.com/sitemap.xml
